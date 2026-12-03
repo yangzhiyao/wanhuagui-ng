@@ -1,0 +1,21 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    rebase-strategy: "auto"
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      # 所有安全更新合并成一个 PR，避免每个告警单开一个
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+      # 常规版本更新：minor/patch 合并，major 仍单独提
+      minor-and-patch:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
