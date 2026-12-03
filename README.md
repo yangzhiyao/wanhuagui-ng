@@ -20,13 +20,13 @@
 
 ```bash
 # 检查依赖漏洞
-pnpm run security:check
+npm run security:check
 
 # 自动修复已知漏洞
-pnpm run security:fix
+npm run security:fix
 
 # 生成安全报告
-pnpm run security:report
+npm run security:report
 ```
 
 ## Development server

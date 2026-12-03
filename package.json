@@ -8,9 +8,9 @@
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
-    "security:check": "pnpm audit && pnpm outdated",
-    "security:fix": "pnpm audit --fix",
-    "security:report": "pnpm audit --json > security-report.json"
+    "security:check": "npm audit && npm outdated",
+    "security:fix": "npm audit fix",
+    "security:report": "npm audit --json > security-report.json"
   },
   "private": true,
   "dependencies": {
